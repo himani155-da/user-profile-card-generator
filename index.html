@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-section">
+        <h2>Create Profile</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="role" placeholder="Enter Role">
+        <input type="text" id="image" placeholder="Enter Image URL">
+        <textarea id="bio" placeholder="Enter Bio"></textarea>
+
+        <button onclick="generateProfile()">Generate Profile</button>
+    </div>
+
+    <div class="card-section">
+        <div class="profile-card">
+            <img id="cardImage" src="" alt="">
+            <h3 id="cardName">Your Name</h3>
+            <p id="cardRole">Your Role</p>
+            <p id="cardBio">Your Bio</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
